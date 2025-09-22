@@ -1,0 +1,173 @@
+/* ===========================
+   PAGE LAYOUT
+=========================== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 1000px;
+    margin: auto;
+    background-image: url('images/background.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    color: #333;
+    padding: 20px;
+}
+
+#wrapper {
+    border: 2px solid #009;
+    background-color: rgba(255,255,255,0.9);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+header {
+    color: #FFF;
+    background-color: #036;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-weight: bold;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+nav {
+    text-align: center;
+    padding: 12px;
+    background-color: #CCF;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #004080;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 5px 8px;
+}
+
+/* Hover and selected page effect */
+nav a:hover,
+nav a.selected {
+    background-color: #004080;
+    color: #FFF;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Responsive nav: vertical on small screens */
+nav a {
+    display: block;
+    width: 30%;
+    margin: 5px auto;
+}
+
+@media only screen and (min-width: 640px) {
+    nav a {
+        display: inline;
+        width: auto;
+        margin: 0 18px;
+    }
+}
+
+/* ===========================
+   MAIN CONTENT
+=========================== */
+main {
+    color: #009;
+}
+
+section {
+    background-color: #FFC;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #036;
+}
+
+/* ===========================
+   IMAGES
+=========================== */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.sports-img {
+    width: 200px;
+    display: block;
+    margin: 10px 0;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+    color: #FFF;
+    background-color: #036;
+    font-size: 10px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* ===========================
+   LIST STYLING
+=========================== */
+ul {
+    margin-left: 20px;
+}
+
+ul.square {
+    list-style-type: square;
+}
+
+ul.circle {
+    list-style-type: circle;
+}
+
+ul.custom {
+    list-style-image: url('images/star.png');
+}
+
+ol {
+    margin-left: 20px;
+}
+
+/* ===========================
+   SPECIAL FORMATTING
+=========================== */
+sub {
+    vertical-align: sub;
+    font-size: 0.8em;
+}
+
+sup {
+    vertical-align: super;
+    font-size: 0.8em;
+}
+
+small {
+    font-size: 0.7em;
+}
+
+span.special-char {
+    color: purple;
+    font-weight: bold;
+    font-size: 1.3em;
+}
